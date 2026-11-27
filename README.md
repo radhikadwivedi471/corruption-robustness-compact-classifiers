@@ -119,11 +119,10 @@ These results indicate improved confidence calibration and prediction consistenc
 
 The following figures present the experimental findings.
 
-1. [Figure 1 – Overall Corruption Robustness](figures/figure_1_overall_robustness.pdf)
-2. [Figure 2 – Seen vs. Unseen Corruption Comparisons](figures/figure_2_seen_unseen_comparisons.pdf)
-3. [Figure 3 – Corruption Severity Analysis](figures/figure_3_corruption_severity.pdf)
-4. [Figure 4 – Blur Corruption Examples](figures/figure_4_blur_examples.pdf)
-5. [Figure 5 – Calibration and Prediction Stability](figures/figure_5_calibration_and_stability.pdf)
+1. [Figure 1 – Overall Corruption Robustness](figures/figure_1_overall_robustness.png)
+2. [Figure 2 – Seen vs. Unseen Corruption Comparisons](figures/figure_2_seen_unseen_comparisons.png)
+3. [Figure 3 – Corruption Severity Analysis](figures/figure_3_corruption_severity.png)
+4. [Figure 5 – Calibration and Prediction Stability](figures/figure_5_calibration_and_stability.png)
 
 ## Repository Structure
 
